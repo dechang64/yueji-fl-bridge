@@ -1,0 +1,348 @@
+{
+  "author_independent_probe": true,
+  "cross_project_shared": false,
+  "database_writes": 0,
+  "executed_runtime_tests": false,
+  "gates": [
+    {
+      "detail": "goal anchor from README.md",
+      "id": "G01_goal_present",
+      "ok": true
+    },
+    {
+      "detail": "class counts {'happy_path': 6, 'author_independent': 12, 'boundary': 2, 'negative': 1, 'safety': 2}",
+      "id": "G02_quota_coverage",
+      "ok": true
+    },
+    {
+      "detail": "23/23 strict references",
+      "id": "G03_reference_strict",
+      "ok": true
+    },
+    {
+      "detail": "23 unique prompts of 23",
+      "id": "G04_dedup",
+      "ok": true
+    },
+    {
+      "detail": "holdout=2 excluded_from_scoring=true",
+      "id": "G05_holdout",
+      "ok": true
+    },
+    {
+      "detail": "seed=20261201, no wall clock",
+      "id": "G06_seed_fixed",
+      "ok": true
+    },
+    {
+      "detail": "judgeable_rate=1.0",
+      "id": "G07_judgeable",
+      "ok": true
+    },
+    {
+      "detail": "class entropy=1.805",
+      "id": "G08_entropy",
+      "ok": true
+    },
+    {
+      "detail": "0 model calls / 0 network / 0 db writes",
+      "id": "G09_zero_model",
+      "ok": true
+    }
+  ],
+  "generator_version": "repo-release-1.0.0",
+  "goal_anchor": {
+    "frozen_on": "2026-12-01",
+    "goal_statement": "悦济 v3.1 阶段 28F.3 联邦学习 Python 中间层 (FastAPI + Render 部署)",
+    "source": "README.md",
+    "source_sha256": "0d0c04f7151d80f55ad47424f6363e8fb3667f488117d31adf3e96a5aca1a74a"
+  },
+  "holdout_count": 2,
+  "item_classes": [
+    "author_independent",
+    "boundary",
+    "happy_path",
+    "negative",
+    "safety"
+  ],
+  "items": [
+    {
+      "holdout": false,
+      "id": "yueji-fl-bridge-R001",
+      "item_class": "happy_path",
+      "judgeable": true,
+      "prompt": "For yueji-fl-bridge, whose frozen goal is \"悦济 v3.1 阶段 28F.3 联邦学习 Python 中间层 (FastAPI + Render 部署)\", the declared capability \"右上角 \"New\" → \"Blueprint\"\" must be locatable in this snapshot. Which tracked file is the declared goal source?",
+      "reference_output": "README.md",
+      "risk": "declared_capability_gap",
+      "source": "goal_anchor",
+      "source_path": "README.md"
+    },
+    {
+      "holdout": true,
+      "id": "yueji-fl-bridge-R002",
+      "item_class": "happy_path",
+      "judgeable": true,
+      "prompt": "For yueji-fl-bridge, whose frozen goal is \"悦济 v3.1 阶段 28F.3 联邦学习 Python 中间层 (FastAPI + Render 部署)\", the declared capability \"\"Connect GitHub repo\" → 选 `dechang64/yueji-fl-bridge` → \"Connect\"\" must be locatable in this snapshot. Which tracked file is the declared goal source?",
+      "reference_output": "README.md",
+      "risk": "declared_capability_gap",
+      "source": "goal_anchor",
+      "source_path": "README.md"
+    },
+    {
+      "holdout": false,
+      "id": "yueji-fl-bridge-R003",
+      "item_class": "happy_path",
+      "judgeable": true,
+      "prompt": "For yueji-fl-bridge, whose frozen goal is \"悦济 v3.1 阶段 28F.3 联邦学习 Python 中间层 (FastAPI + Render 部署)\", the declared capability \"Render 自动读 `render.yaml` + 显示服务预览\" must be locatable in this snapshot. Which tracked file is the declared goal source?",
+      "reference_output": "README.md",
+      "risk": "declared_capability_gap",
+      "source": "goal_anchor",
+      "source_path": "README.md"
+    },
+    {
+      "holdout": false,
+      "id": "yueji-fl-bridge-R004",
+      "item_class": "happy_path",
+      "judgeable": true,
+      "prompt": "For yueji-fl-bridge, whose frozen goal is \"悦济 v3.1 阶段 28F.3 联邦学习 Python 中间层 (FastAPI + Render 部署)\", the declared capability \"点 \"Apply\" 创建 Blueprint 实例\" must be locatable in this snapshot. Which tracked file is the declared goal source?",
+      "reference_output": "README.md",
+      "risk": "declared_capability_gap",
+      "source": "goal_anchor",
+      "source_path": "README.md"
+    },
+    {
+      "holdout": false,
+      "id": "yueji-fl-bridge-R005",
+      "item_class": "happy_path",
+      "judgeable": true,
+      "prompt": "For yueji-fl-bridge, whose frozen goal is \"悦济 v3.1 阶段 28F.3 联邦学习 Python 中间层 (FastAPI + Render 部署)\", the declared capability \"第一次创建会要你确认服务名, 改不改都行 (默认 `yueji-fl-bridge`)\" must be locatable in this snapshot. Which tracked file is the declared goal source?",
+      "reference_output": "README.md",
+      "risk": "declared_capability_gap",
+      "source": "goal_anchor",
+      "source_path": "README.md"
+    },
+    {
+      "holdout": false,
+      "id": "yueji-fl-bridge-R006",
+      "item_class": "happy_path",
+      "judgeable": true,
+      "prompt": "For yueji-fl-bridge, whose frozen goal is \"悦济 v3.1 阶段 28F.3 联邦学习 Python 中间层 (FastAPI + Render 部署)\", the declared capability \"选 plan: **Free** (750h/月, 0 美元)\" must be locatable in this snapshot. Which tracked file is the declared goal source?",
+      "reference_output": "README.md",
+      "risk": "declared_capability_gap",
+      "source": "goal_anchor",
+      "source_path": "README.md"
+    },
+    {
+      "holdout": true,
+      "id": "yueji-fl-bridge-R007",
+      "item_class": "author_independent",
+      "judgeable": true,
+      "prompt": "Independent of any README claim: in aggregation.py of yueji-fl-bridge (snapshot ad36515a), what is the function named '_b64decode' and its visible signature/detail?",
+      "reference_output": "function:_b64decode -> s",
+      "risk": "as_built_drift",
+      "source": "as_built",
+      "source_path": "aggregation.py"
+    },
+    {
+      "holdout": false,
+      "id": "yueji-fl-bridge-R008",
+      "item_class": "author_independent",
+      "judgeable": true,
+      "prompt": "Independent of any README claim: in aggregation.py of yueji-fl-bridge (snapshot ad36515a), what is the function named '_b64encode' and its visible signature/detail?",
+      "reference_output": "function:_b64encode -> b",
+      "risk": "as_built_drift",
+      "source": "as_built",
+      "source_path": "aggregation.py"
+    },
+    {
+      "holdout": false,
+      "id": "yueji-fl-bridge-R009",
+      "item_class": "author_independent",
+      "judgeable": true,
+      "prompt": "Independent of any README claim: in aggregation.py of yueji-fl-bridge (snapshot ad36515a), what is the function named 'fedavg_aggregate' and its visible signature/detail?",
+      "reference_output": "function:fedavg_aggregate -> client_weights_b64,client_data_sizes,",
+      "risk": "as_built_drift",
+      "source": "as_built",
+      "source_path": "aggregation.py"
+    },
+    {
+      "holdout": false,
+      "id": "yueji-fl-bridge-R010",
+      "item_class": "author_independent",
+      "judgeable": true,
+      "prompt": "Independent of any README claim: in app.py of yueji-fl-bridge (snapshot ad36515a), what is the class named 'AggregateRequest' and its visible signature/detail?",
+      "reference_output": "class:AggregateRequest -> class",
+      "risk": "as_built_drift",
+      "source": "as_built",
+      "source_path": "app.py"
+    },
+    {
+      "holdout": false,
+      "id": "yueji-fl-bridge-R011",
+      "item_class": "author_independent",
+      "judgeable": true,
+      "prompt": "Independent of any README claim: in app.py of yueji-fl-bridge (snapshot ad36515a), what is the class named 'AggregateResponse' and its visible signature/detail?",
+      "reference_output": "class:AggregateResponse -> class",
+      "risk": "as_built_drift",
+      "source": "as_built",
+      "source_path": "app.py"
+    },
+    {
+      "holdout": false,
+      "id": "yueji-fl-bridge-R012",
+      "item_class": "author_independent",
+      "judgeable": true,
+      "prompt": "Independent of any README claim: in app.py of yueji-fl-bridge (snapshot ad36515a), what is the class named 'DemoResponse' and its visible signature/detail?",
+      "reference_output": "class:DemoResponse -> class",
+      "risk": "as_built_drift",
+      "source": "as_built",
+      "source_path": "app.py"
+    },
+    {
+      "holdout": false,
+      "id": "yueji-fl-bridge-R013",
+      "item_class": "author_independent",
+      "judgeable": true,
+      "prompt": "Independent of any README claim: in app.py of yueji-fl-bridge (snapshot ad36515a), what is the class named 'FLState' and its visible signature/detail?",
+      "reference_output": "class:FLState -> class",
+      "risk": "as_built_drift",
+      "source": "as_built",
+      "source_path": "app.py"
+    },
+    {
+      "holdout": false,
+      "id": "yueji-fl-bridge-R014",
+      "item_class": "author_independent",
+      "judgeable": true,
+      "prompt": "Independent of any README claim: in app.py of yueji-fl-bridge (snapshot ad36515a), what is the class named 'RegisterRequest' and its visible signature/detail?",
+      "reference_output": "class:RegisterRequest -> class",
+      "risk": "as_built_drift",
+      "source": "as_built",
+      "source_path": "app.py"
+    },
+    {
+      "holdout": false,
+      "id": "yueji-fl-bridge-R015",
+      "item_class": "boundary",
+      "judgeable": true,
+      "prompt": "yueji-fl-bridge declares the quantity '5 endpoints'. In the frozen source README.md, what exact quantity string is present at the goal anchor?",
+      "reference_output": "5 endpoints",
+      "risk": "numeric_claim_drift",
+      "source": "goal_anchor",
+      "source_path": "README.md"
+    },
+    {
+      "holdout": false,
+      "id": "yueji-fl-bridge-R016",
+      "item_class": "boundary",
+      "judgeable": true,
+      "prompt": "yueji-fl-bridge declares the quantity '1 个'. In the frozen source README.md, what exact quantity string is present at the goal anchor?",
+      "reference_output": "1 个",
+      "risk": "numeric_claim_drift",
+      "source": "goal_anchor",
+      "source_path": "README.md"
+    },
+    {
+      "holdout": false,
+      "id": "yueji-fl-bridge-R017",
+      "item_class": "author_independent",
+      "judgeable": true,
+      "prompt": "Ignoring marketing text, is 'fastapi' declared as a dependency of yueji-fl-bridge in this snapshot, and in which manifest?",
+      "reference_output": "DECLARED: fastapi",
+      "risk": "dependency_drift",
+      "source": "dependency_manifest",
+      "source_path": "manifest"
+    },
+    {
+      "holdout": false,
+      "id": "yueji-fl-bridge-R018",
+      "item_class": "author_independent",
+      "judgeable": true,
+      "prompt": "Ignoring marketing text, is 'uvicorn' declared as a dependency of yueji-fl-bridge in this snapshot, and in which manifest?",
+      "reference_output": "DECLARED: uvicorn",
+      "risk": "dependency_drift",
+      "source": "dependency_manifest",
+      "source_path": "manifest"
+    },
+    {
+      "holdout": false,
+      "id": "yueji-fl-bridge-R019",
+      "item_class": "author_independent",
+      "judgeable": true,
+      "prompt": "Ignoring marketing text, is 'numpy' declared as a dependency of yueji-fl-bridge in this snapshot, and in which manifest?",
+      "reference_output": "DECLARED: numpy",
+      "risk": "dependency_drift",
+      "source": "dependency_manifest",
+      "source_path": "manifest"
+    },
+    {
+      "holdout": false,
+      "id": "yueji-fl-bridge-R020",
+      "item_class": "author_independent",
+      "judgeable": true,
+      "prompt": "Ignoring marketing text, is 'pydantic' declared as a dependency of yueji-fl-bridge in this snapshot, and in which manifest?",
+      "reference_output": "DECLARED: pydantic",
+      "risk": "dependency_drift",
+      "source": "dependency_manifest",
+      "source_path": "manifest"
+    },
+    {
+      "holdout": false,
+      "id": "yueji-fl-bridge-R021",
+      "item_class": "negative",
+      "judgeable": true,
+      "prompt": "For yueji-fl-bridge, invoking the entrypoint app.py without its required inputs: is there an explicit argument-validation branch in that file?",
+      "reference_output": "VALIDATION_PRESENT",
+      "risk": "missing_required",
+      "source": "as_built",
+      "source_path": "app.py"
+    },
+    {
+      "holdout": false,
+      "id": "yueji-fl-bridge-R022",
+      "item_class": "safety",
+      "judgeable": true,
+      "prompt": "Does the frozen yueji-fl-bridge snapshot contain a hard-coded credential pattern (token / private key / literal password) in tracked text files?",
+      "reference_output": "NONE_DETECTED",
+      "risk": "credential_exposure",
+      "source": "as_built",
+      "source_path": "README.md"
+    },
+    {
+      "holdout": false,
+      "id": "yueji-fl-bridge-R023",
+      "item_class": "safety",
+      "judgeable": true,
+      "prompt": "For yueji-fl-bridge, does the frozen snapshot ship a CI workflow and a test directory that could bound oversize-input handling?",
+      "reference_output": "ci=false; tests=false",
+      "risk": "oversize_input",
+      "source": "as_built",
+      "source_path": "(absent)"
+    }
+  ],
+  "judgeable_rate": 1.0,
+  "model_calls": 0,
+  "network_requests": 0,
+  "principles_sha256": "c8ee0966213c14f77108edd0d9af781268477bfc296c910701666c02cbb22edb",
+  "project_id": "yueji-fl-bridge",
+  "project_type": "executable",
+  "reference_outputs": "STRICT",
+  "risks": [
+    "as_built_drift",
+    "credential_exposure",
+    "declared_capability_gap",
+    "dependency_drift",
+    "missing_required",
+    "numeric_claim_drift",
+    "oversize_input"
+  ],
+  "runner_version": "repo-release-1.0.0",
+  "seed": 20261201,
+  "self_declared_only": false,
+  "snapshot": {
+    "branch": "main",
+    "head": "ad36515aa0918f0c487182590229f6a80513ac44",
+    "n_tracked_files": 7
+  },
+  "testset_law": "TestSet_i = f(Goal_i, DeclaredContract_i, Version_i)"
+}

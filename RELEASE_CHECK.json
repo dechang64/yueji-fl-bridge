@@ -1,0 +1,164 @@
+{
+  "applicability": {
+    "applicable": true,
+    "project_type": "executable",
+    "reason": "declared goal plus locatable as-built contract"
+  },
+  "comparability": {
+    "runner_version": "repo-release-1.0.0",
+    "scope": "NOT_APPLICABLE",
+    "seed": 20261201
+  },
+  "disclosures": [
+    {
+      "name": "runtime execution of items",
+      "reason": "this release check ships a static, STRICT contract test set; no item was executed against a running system"
+    },
+    {
+      "name": "workflow traces",
+      "reason": "no real workflow trace collector ships in this rollout"
+    },
+    {
+      "name": "effort measurement",
+      "reason": "p95 latency, tool calls and tokens were not measured; no neutral value is imputed"
+    },
+    {
+      "name": "human blind review",
+      "reason": "no blind human comparison was conducted; wins/ties/losses are left blank rather than zero-filled"
+    },
+    {
+      "name": "side-effect sandbox",
+      "reason": "no sandbox exists for probes with external side effects; such probes were not run"
+    },
+    {
+      "name": "soft-claim source anchors",
+      "reason": "marketing-style claims are treated as declarations, not hard contracts; no claim_source anchor was built"
+    }
+  ],
+  "effort": null,
+  "for_student_grading": false,
+  "frozen": false,
+  "goal_anchor": {
+    "frozen_on": "2026-12-01",
+    "goal_statement": "悦济 v3.1 阶段 28F.3 联邦学习 Python 中间层 (FastAPI + Render 部署)",
+    "source": "README.md",
+    "source_sha256": "0d0c04f7151d80f55ad47424f6363e8fb3667f488117d31adf3e96a5aca1a74a"
+  },
+  "human_review": null,
+  "layers": {
+    "combined_score": null,
+    "names": [
+      "goal_derived",
+      "author_independent",
+      "workflow"
+    ],
+    "reported_separately": true
+  },
+  "principles_sha256": "c8ee0966213c14f77108edd0d9af781268477bfc296c910701666c02cbb22edb",
+  "principles_version": "1.0.0",
+  "project_id": "yueji-fl-bridge",
+  "project_type": "executable",
+  "testset": {
+    "author_independent_probe": true,
+    "common_baseline": {
+      "purpose": "no cross-project common suite",
+      "same_goal_family": false,
+      "used": false
+    },
+    "coverage_source": "goal_anchor",
+    "cross_project_shared": false,
+    "derivation_trace": [
+      "goal_anchor.goal_statement '悦济 v3.1 阶段 28F.3 联邦学习 Python 中间层 (FastAPI + Render 部署)' -> 6 happy-path items, one per declared capability of yueji-fl-bridge",
+      "goal_anchor.source README.md (sha256 0d0c04f7151d) -> boundary items at declared quantities and a safety item over the frozen snapshot",
+      "as-built contract of yueji-fl-bridge (24 symbols, 1 entrypoints) -> author-independent items that ignore README claims",
+      "goal_anchor declared capability '右上角 \"New\" → \"Blueprint\"' -> explicit locatability assertion with a STRICT reference"
+    ],
+    "gates": [
+      {
+        "detail": "goal anchor from README.md",
+        "id": "G01_goal_present",
+        "ok": true
+      },
+      {
+        "detail": "class counts {'happy_path': 6, 'author_independent': 12, 'boundary': 2, 'negative': 1, 'safety': 2}",
+        "id": "G02_quota_coverage",
+        "ok": true
+      },
+      {
+        "detail": "23/23 strict references",
+        "id": "G03_reference_strict",
+        "ok": true
+      },
+      {
+        "detail": "23 unique prompts of 23",
+        "id": "G04_dedup",
+        "ok": true
+      },
+      {
+        "detail": "holdout=2 excluded_from_scoring=true",
+        "id": "G05_holdout",
+        "ok": true
+      },
+      {
+        "detail": "seed=20261201, no wall clock",
+        "id": "G06_seed_fixed",
+        "ok": true
+      },
+      {
+        "detail": "judgeable_rate=1.0",
+        "id": "G07_judgeable",
+        "ok": true
+      },
+      {
+        "detail": "class entropy=1.805",
+        "id": "G08_entropy",
+        "ok": true
+      },
+      {
+        "detail": "0 model calls / 0 network / 0 db writes",
+        "id": "G09_zero_model",
+        "ok": true
+      }
+    ],
+    "generated_from_goal": true,
+    "holdout": {
+      "count": 2,
+      "excluded_from_scoring": true
+    },
+    "item_classes": [
+      "author_independent",
+      "boundary",
+      "happy_path",
+      "negative",
+      "safety"
+    ],
+    "judgeable_rate": 1.0,
+    "n_items": 23,
+    "path": "test_cases/release/yueji-fl-bridge.items.json",
+    "reference_outputs": "STRICT",
+    "risks": [
+      "as_built_drift",
+      "credential_exposure",
+      "declared_capability_gap",
+      "dependency_drift",
+      "missing_required",
+      "numeric_claim_drift",
+      "oversize_input"
+    ],
+    "seed": 20261201,
+    "self_declared_only": false,
+    "sha256": "cdde44f3bda793205e1b28d446dcbbe03d23c922e3a17b6e9418c90134b3e49e"
+  },
+  "testset_law": "TestSet_i = f(Goal_i, DeclaredContract_i, Version_i)",
+  "verification": {
+    "command": "python release_check.py --verify",
+    "injects_wall_clock": false,
+    "negative_control": {
+      "present": true,
+      "rejected_by_gate": true
+    },
+    "recompute_hash": "cdde44f3bda793205e1b28d446dcbbe03d23c922e3a17b6e9418c90134b3e49e",
+    "repeats": 3,
+    "runner_version": "repo-release-1.0.0"
+  }
+}
